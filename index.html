@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Redirecting...</title>
+    <script>
+        // SurveyCake 六個連結
+        const links = [
+            "https://www.surveycake.com/s/rpN90",
+            "https://www.surveycake.com/s/LxYmR",
+            "https://www.surveycake.com/s/ypxnR",
+            "https://www.surveycake.com/s/QOGlL",
+            "https://www.surveycake.com/s/AdebR",
+            "https://www.surveycake.com/s/qpemd"
+        ];
+
+        // 隨機導向其中一個
+        const randomLink = links[Math.floor(Math.random() * links.length)];
+        window.location.href = randomLink;
+    </script>
+</head>
+<body>
+    <p>Redirecting...</p>
+</body>
+</html>
